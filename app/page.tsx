@@ -76,10 +76,8 @@ export default function HomePage() {
           <div className="dual-card card-shop">
             <div className="dual-card-overlay"></div>
             <div className="dual-card-content">
-              <h3>Bakery Orders</h3>
-              <p></p>
               <Link href="/bakery" className="btn-primary">
-                Explore Bakery &rarr;
+                Bakery Orders &rarr;
               </Link>
             </div>
           </div>
@@ -88,10 +86,8 @@ export default function HomePage() {
           <div className="dual-card card-menu">
             <div className="dual-card-overlay"></div>
             <div className="dual-card-content">
-              <h3>Cafe Menu</h3>
-              <p></p>
               <Link href="/menu" className="btn-primary">
-                View Menu &rarr;
+                Cafe Menu &rarr;
               </Link>
             </div>
           </div>
